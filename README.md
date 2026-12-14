@@ -72,6 +72,10 @@ inDrive is a global ride-hailing, delivery, and urban-services platform built ar
 
 Everything profiled for Indrive is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/indrive/](https://apis.io/providers/indrive/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [inDrive API](https://apis.io/apis/indrive/indrive-api/) — inDrive provides ride-hailing, delivery, and urban services but does not publish a public developer API.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
